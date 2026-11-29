@@ -1,9 +1,5 @@
 # Modulacion-AM
 Implementación y análisis de un sistema de modulación en amplitud utilizando Python.
-# Crear el archivo README.md del proyecto
-
-contenido_readme = """
-# Implementación y análisis de un sistema de modulación en amplitud (AM)
 
 ## 1. Descripción del proyecto
 
